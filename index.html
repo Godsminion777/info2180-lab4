@@ -4,18 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Avengers Character Search</title>
-    <!-- Link to the CSS file you will create -->
     <link rel="stylesheet" href="styles.css">
     <script src="app.js" defer></script>
 </head>
 <body>
-    <header>
-        <h1>Avengers Character Search</h1>
-    </header>
-    <main>
-        <button id="search-btn">Search</button>
-        
-        <div id="result"></div>
-    </main>
+    <div class="container">
+        <header>
+            <h1>AVENGERS CHARACTER SEARCH</h1>
+        </header>
+        <main>
+            <form id="search-form">
+                <div class="form-group">
+                    <label for="search-field">Search by Full Name or Alias</label>
+                    <input type="text" id="search-field" placeholder="e.g. Captain America or Steve Rogers">
+                    <button type="submit" id="search-btn">Search</button>
+                </div>
+            </form>
+            
+            <section class="result-section">
+                <h2>RESULT</h2>
+                <hr>
+                <div id="result">
+                    <!-- Results will be injected here by JavaScript -->
+                </div>
+            </section>
+        </main>
+    </div>
 </body>
 </html>
